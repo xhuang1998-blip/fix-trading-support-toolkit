@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Environments & IDEs
+.venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary log outputs
+logs/output_*.log
